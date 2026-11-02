@@ -66,13 +66,16 @@ export class VisitSectionUI {
           ${tr('Ancorar Base no Posto Avançado:', 'Anchor base at outpost:')}
         </div>
         <div style="display: flex; gap: 4px; margin-top: 2px;">
-          <button class="btn btn-anchor-crystal" data-crystal="north" style="flex: 1; font-size: 10px; justify-content: center; color: #38bdf8; padding: 3px 4px;" title="${tr('Ancorar no Freedom Outpost North (0, 150)', 'Anchor at Freedom Outpost North (0, 150)')}">
+          <button class="btn btn-anchor-crystal" data-crystal="north" style="flex: 1; font-size: 10px; justify-content: center; color: #38bdf8; padding: 3px 2px;" title="${tr('Ancorar no Freedom Outpost North (141, 204)', 'Anchor at Freedom Outpost North (141, 204)')}">
             🏰 ${tr('Norte', 'North')}
           </button>
-          <button class="btn btn-anchor-crystal" data-crystal="west" style="flex: 1; font-size: 10px; justify-content: center; color: #34d399; padding: 3px 4px;" title="${tr('Ancorar no Freedom Outpost West (-320, -250)', 'Anchor at Freedom Outpost West (-320, -250)')}">
+          <button class="btn btn-anchor-crystal" data-crystal="newtown" style="flex: 1; font-size: 10px; justify-content: center; color: #c084fc; padding: 3px 2px;" title="${tr('Ancorar no Freedom Outpost Newtown (-154, 93)', 'Anchor at Freedom Outpost Newtown (-154, 93)')}">
+            🏰 NT
+          </button>
+          <button class="btn btn-anchor-crystal" data-crystal="west" style="flex: 1; font-size: 10px; justify-content: center; color: #34d399; padding: 3px 2px;" title="${tr('Ancorar no Freedom Outpost West (-180, -188)', 'Anchor at Freedom Outpost West (-180, -188)')}">
             🏰 ${tr('Oeste', 'West')}
           </button>
-          <button class="btn btn-anchor-crystal" data-crystal="east" style="flex: 1; font-size: 10px; justify-content: center; color: #f87171; padding: 3px 4px;" title="${tr('Ancorar no Freedom Outpost East (60, -180)', 'Anchor at Freedom Outpost East (60, -180)')}">
+          <button class="btn btn-anchor-crystal" data-crystal="east" style="flex: 1; font-size: 10px; justify-content: center; color: #f87171; padding: 3px 2px;" title="${tr('Ancorar no Freedom Outpost East (193, -109)', 'Anchor at Freedom Outpost East (193, -109)')}">
             🏰 ${tr('Leste', 'East')}
           </button>
         </div>

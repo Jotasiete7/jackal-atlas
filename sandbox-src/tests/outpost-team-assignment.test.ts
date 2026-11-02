@@ -27,8 +27,8 @@ describe('Outpost Team Assignment & Initial Spawn', () => {
 
     expect(visit.station_x).toBe(CRYSTAL_BASES.east.tileX);
     expect(visit.station_y).toBe(CRYSTAL_BASES.east.tileY);
-    expect(visit.station_x).toBe(60);
-    expect(visit.station_y).toBe(-180);
+    expect(visit.station_x).toBe(193);
+    expect(visit.station_y).toBe(-109);
     expect(visit.range_tiles).toBe(CONFIG.DEFAULT_VISIT_RANGE_TILES);
   });
 
@@ -46,22 +46,29 @@ describe('Outpost Team Assignment & Initial Spawn', () => {
     // Anchor to North
     visits.anchorToOutpost('north', 'Team North');
     let v = visits.getCurrentVisit();
-    expect(v.station_x).toBe(0);
-    expect(v.station_y).toBe(150);
+    expect(v.station_x).toBe(141);
+    expect(v.station_y).toBe(204);
     expect(v.author).toBe('Team North');
+
+    // Anchor to Newtown
+    visits.anchorToOutpost('newtown', 'Team Newtown');
+    v = visits.getCurrentVisit();
+    expect(v.station_x).toBe(-154);
+    expect(v.station_y).toBe(93);
+    expect(v.author).toBe('Team Newtown');
 
     // Anchor to West
     visits.anchorToOutpost('west', 'Team West');
     v = visits.getCurrentVisit();
-    expect(v.station_x).toBe(-320);
-    expect(v.station_y).toBe(-250);
+    expect(v.station_x).toBe(-180);
+    expect(v.station_y).toBe(-188);
     expect(v.author).toBe('Team West');
 
     // Anchor back to East (EET)
     visits.anchorToOutpost('east', 'Team EET');
     v = visits.getCurrentVisit();
-    expect(v.station_x).toBe(60);
-    expect(v.station_y).toBe(-180);
+    expect(v.station_x).toBe(193);
+    expect(v.station_y).toBe(-109);
     expect(v.author).toBe('Team EET');
   });
 
@@ -88,6 +95,10 @@ describe('Outpost Team Assignment & Initial Spawn', () => {
     // Change guild to North
     (sync as any).currentProfile.guild.outpost = 'north';
     expect(sync.getUserOutpost()).toBe('north');
+
+    // Change guild to Newtown
+    (sync as any).currentProfile.guild.outpost = 'newtown';
+    expect(sync.getUserOutpost()).toBe('newtown');
 
     // Change guild to West
     (sync as any).currentProfile.guild.outpost = 'west';
